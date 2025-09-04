@@ -1,0 +1,2 @@
+# AI-Powered-Student-Stress-Monitoring-ML-Approach-Using-Lifestyle-Behavior-Academic-Data
+Student Stress Monitoring using Machine Learning – Conducted EDA and applied models like Decision Trees, Logistic Regression, Random Forest, XGBoost, and SVM. Decision Tree achieved 90.27% accuracy, showing that simple, interpretable models can effectively predict stress and support real-time stress management apps.
